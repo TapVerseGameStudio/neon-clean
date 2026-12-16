@@ -1,1 +1,1 @@
-V2.3 celebration patch. Replace index.html and game.js inside v2 only. Cleaning engine unchanged. Next level unlocks after 1.8 seconds.
+Neon Clean V2.4: foreground 3D tool rendering, cached tools and stage masks, bounded painting work. Upload index.html and game.js inside v2 only. Browser testing required.
