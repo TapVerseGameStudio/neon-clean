@@ -1,0 +1,1 @@
+Neon Clean 2.1 — fixed view, five tool indicators, visible UV coverage. Replace index.html and game.js inside v2 only. Requires internet for Three.js. Stage completion uses 98% sampled visible surface tolerance. Browser testing pending. Existing storage key unchanged.
